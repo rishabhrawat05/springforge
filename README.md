@@ -1,5 +1,6 @@
 <p align="center">
-  <img src="https://via.placeholder.com/160x160.png?text=Logo" alt="SpringForge logo" width="120" />
+   <img width="1700" height="500" alt="image" src="https://github.com/user-attachments/assets/b250e3f0-45d7-4c04-8380-647c6927ebfe" />
+
 </p>
 
 <h1 align="center">SpringForge</h1>
