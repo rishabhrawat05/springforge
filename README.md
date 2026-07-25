@@ -3,7 +3,7 @@
 
 </p>
 
-<h1 align="center">SpringForge</h1>
+<h1 align="center">SpringForge ^-^</h1>
 
 <p align="center">
   A fast, interactive command-line tool for scaffolding Spring Boot projects without leaving your terminal.
@@ -12,7 +12,6 @@
 <p align="center">
   <img src="https://img.shields.io/github/v/release/rishabhrawat05/springforge" alt="Latest release" />
   <img src="https://img.shields.io/github/license/rishabhrawat05/springforge" alt="License" />
-  <img src="https://img.shields.io/github/actions/workflow/status/rishabhrawat05/springforge/release.yml" alt="Build status" />
   <img src="https://img.shields.io/badge/Java-21%2B-orange" alt="Java 21+" />
   <img src="https://img.shields.io/github/stars/rishabhrawat05/springforge" alt="Stars" />
 </p>
@@ -39,13 +38,13 @@ Instead of navigating start.spring.io manually, you run a single command and ans
 ### macOS / Linux
 
 ```bash
-curl -fsSL https://raw.githubusercontent.com/YOUR_USERNAME/springforge/main/install.sh | bash
+curl -fsSL https://raw.githubusercontent.com/rishabhrawat05/springforge/main/install.sh | bash
 ```
 
 ### Windows (PowerShell)
 
 ```powershell
-irm https://raw.githubusercontent.com/YOUR_USERNAME/springforge/main/install.ps1 | iex
+irm https://raw.githubusercontent.com/rishabhrawat05/springforge/main/install.ps1 | iex
 ```
 
 Both installers download the latest release, install it to a local directory, and add it to your `PATH` automatically. Restart your terminal afterward to pick up the change.
