@@ -34,6 +34,14 @@ Instead of navigating start.spring.io manually, you run a single command and ans
 - Single self-contained CLI binary with no external configuration required
 - Cross-platform: Windows, macOS, and Linux
 
+## Working
+
+
+https://github.com/user-attachments/assets/de432246-b0a8-4932-97cc-8ba457defe23
+
+
+
+
 ## Installation
 
 ### macOS / Linux
