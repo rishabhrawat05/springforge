@@ -1,5 +1,6 @@
 package org.springforge.springforgecli.service;
 
+import org.springforge.springforgecli.model.DependencyPresets;
 import org.springforge.springforgecli.model.Metadata;
 
 import java.io.IOException;
@@ -87,7 +88,6 @@ public class MetadataService {
         for (JsonNode group : groups) {
 
             String category = group.path("name").asText();
-
             for (JsonNode dependency : group.path("values")) {
 
                 Dependency dep = new Dependency();

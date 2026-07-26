@@ -15,6 +15,7 @@ public final class SearchableMultiSelect<T> implements Prompt<List<T>> {
     private final Function<T, String> labelFn;
     private final Set<T> selected = new LinkedHashSet<>();
 
+
     public SearchableMultiSelect(String title, List<T> items, Function<T, String> labelFn) {
         if (items.isEmpty()) {
             throw new IllegalArgumentException("SearchableMultiSelect requires at least one item: " + title);
@@ -22,6 +23,16 @@ public final class SearchableMultiSelect<T> implements Prompt<List<T>> {
         this.title = title;
         this.allItems = items;
         this.labelFn = labelFn;
+    }
+
+    public SearchableMultiSelect(String title, List<T> items, Function<T, String> labelFn, List<T> preselected) {
+        if (items.isEmpty()) {
+            throw new IllegalArgumentException("SearchableMultiSelect requires at least one item: " + title);
+        }
+        this.title = title;
+        this.allItems = items;
+        this.labelFn = labelFn;
+        this.selected.addAll(preselected);
     }
 
     @Override

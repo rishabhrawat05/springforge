@@ -13,6 +13,7 @@ public class ProjectConfig {
     private String buildTool = "gradle-project";
     private String language = "java";
     private List<Dependency> dependencies;
+    private List<String> presetDependencyIds;
 
     public String getArtifactId() {
         return artifactId;
@@ -82,5 +83,12 @@ public class ProjectConfig {
     }
     public void setDependencies(List<Dependency> dependencies) {
         this.dependencies = dependencies;
+    }
+
+    public List<String> getPresetDependencyIds() {
+        return presetDependencyIds;
+    }
+    public void setPresetDependencyIds(List<String> presetDependencyIds) {
+        this.presetDependencyIds = presetDependencyIds;
     }
 }
