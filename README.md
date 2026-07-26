@@ -127,7 +127,7 @@ SpringForge fetches its list of available Java versions, Spring Boot versions, b
 ## Building from source
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/springforge.git
+git clone https://github.com/rishabhrawat05/springforge.git
 cd springforge
 ./gradlew clean installDist
 ```
